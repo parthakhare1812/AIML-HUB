@@ -1,0 +1,722 @@
+[
+    {
+        "title": "Day 01: Intelligent File Organizer",
+        "category": "Challenge",
+        "sub_category": "Phase 1",
+        "day": 1,
+        "description": "Description: A background service that watches a directory (e.g., Downloads) and automatically sorts files into folders based on file type (Images, Docs, Installers). Tech Stack: Python (watchdog, shutil, os). ",
+        "code_snippets": []
+    },
+    {
+        "title": "Day 02: Automated LinkedIn Job Scraper",
+        "category": "Challenge",
+        "sub_category": "Phase 1",
+        "day": 2,
+        "description": "Description: A bot that scrapes job listings for specific roles and keywords, saving results to a CSV file for analysis. Tech Stack: Python (BeautifulSoup or Selenium, Pandas). ",
+        "code_snippets": []
+    },
+    {
+        "title": "Day 03: PDF Invoice Data Extractor",
+        "category": "Challenge",
+        "sub_category": "Phase 1",
+        "day": 3,
+        "description": "Description: A tool to parse unstructured PDF invoices, extract key fields (Date, Amount, Vendor), and export them to Excel. Tech Stack: Python (pdfplumber, openpyxl). ",
+        "code_snippets": []
+    },
+    {
+        "title": "Day 04: YouTube Media Downloader (GUI)",
+        "category": "Challenge",
+        "sub_category": "Phase 1",
+        "day": 4,
+        "description": "Description: A desktop application allowing users to download video or audio from YouTube links with format selection. Tech Stack: Python (Tkinter/CustomTkinter, yt-dlp). ",
+        "code_snippets": []
+    },
+    {
+        "title": "Day 05: Automated Birthday/Event Wisher",
+        "category": "Challenge",
+        "sub_category": "Phase 1",
+        "day": 5,
+        "description": "Description: A scheduler that reads a database of dates and sends custom WhatsApp/Email messages automatically. Tech Stack: Python (pywhatkit, smtplib, schedule). ",
+        "code_snippets": []
+    },
+    {
+        "title": "Day 06: Website Uptime & Latency Monitor",
+        "category": "Challenge",
+        "sub_category": "Phase 1",
+        "day": 6,
+        "description": "Description: A script that monitors the health of multiple websites, logging response times and alerting on downtime. Tech Stack: Python (requests, logging). ",
+        "code_snippets": []
+    },
+    {
+        "title": "Day 07: CLI Currency Converter (Live API)",
+        "category": "Challenge",
+        "sub_category": "Phase 1",
+        "day": 7,
+        "description": "Description: A command-line interface tool that converts currencies using real-time financial market data. Tech Stack: Python (REST API integration). 3. Phase 2: Data Science & Visual Dashboards (Days 8\u201315) Focus: Data Analysis, Machine Learning, and User Interfaces. ",
+        "code_snippets": []
+    },
+    {
+        "title": "Day 08: Movie Recommendation Engine",
+        "category": "Challenge",
+        "sub_category": "Phase 1",
+        "day": 8,
+        "description": "Description: A content-based filtering system that suggests movies based on similarity scores of genres/plots. Tech Stack: ML (Scikit-Learn, Pandas). ",
+        "code_snippets": []
+    },
+    {
+        "title": "Day 09: Stock Market Sentiment Analyzer",
+        "category": "Challenge",
+        "sub_category": "Phase 1",
+        "day": 9,
+        "description": "Description: A tool that analyzes news headlines to determine if the market sentiment for a specific stock is Bullish or Bearish. Tech Stack: NLP (VADER, TextBlob). ",
+        "code_snippets": []
+    },
+    {
+        "title": "Day 10: IPL/Cricket Match Outcome Predictor",
+        "category": "Challenge",
+        "sub_category": "Phase 1",
+        "day": 10,
+        "description": "Description: A classification model predicting the winner of a match based on historical venue and team stats. Tech Stack: Machine Learning (RandomForest, LogisticRegression). ",
+        "code_snippets": []
+    },
+    {
+        "title": "Day 11: Global Health Trends Dashboard",
+        "category": "Challenge",
+        "sub_category": "Phase 1",
+        "day": 11,
+        "description": "Description: An interactive web dashboard visualizing health or economic datasets with filters and maps. Tech Stack: Streamlit, Plotly. ",
+        "code_snippets": []
+    },
+    {
+        "title": "Day 12: Customer Churn Prediction Model",
+        "category": "Challenge",
+        "sub_category": "Phase 1",
+        "day": 12,
+        "description": "Description: A business intelligence tool predicting which customers are likely to cancel a subscription. Tech Stack: Machine Learning (Classification metrics). ",
+        "code_snippets": []
+    },
+    {
+        "title": "Day 13: Credit Card Fraud Detection System",
+        "category": "Challenge",
+        "sub_category": "Phase 1",
+        "day": 13,
+        "description": "Description: An anomaly detection model working on highly unbalanced financial transaction data. Tech Stack: ML (SMOTE, Isolation Forest). ",
+        "code_snippets": []
+    },
+    {
+        "title": "Day 14: Auto-EDA Tool (Exploratory Data Analysis)",
+        "category": "Challenge",
+        "sub_category": "Phase 1",
+        "day": 14,
+        "description": "Description: A web app where users upload a CSV, and the system automatically generates statistical summaries and charts. Tech Stack: Streamlit, Pandas Profiling. ",
+        "code_snippets": []
+    },
+    {
+        "title": "Day 15: Advanced House Price Prediction",
+        "category": "Challenge",
+        "sub_category": "Phase 1",
+        "day": 15,
+        "description": "Description: A regression model using Gradient Boosting to predict real estate prices with high accuracy. Tech Stack: XGBoost. 4. Phase 3: Computer Vision & Applied AI (Days 16\u201323) Focus: Image Processing, Real-time Detection, and MediaPipe. ",
+        "code_snippets": []
+    },
+    {
+        "title": "Day 16: AI Virtual Mouse",
+        "category": "Challenge",
+        "sub_category": "Phase 1",
+        "day": 16,
+        "description": "Description: Control the computer cursor and clicks using hand gestures captured via webcam. Tech Stack: OpenCV, MediaPipe, PyAutoGUI. ",
+        "code_snippets": []
+    },
+    {
+        "title": "Day 17: Driver Drowsiness Detection System",
+        "category": "Challenge",
+        "sub_category": "Phase 1",
+        "day": 17,
+        "description": "Description: A safety system that detects eye closure duration and triggers an alarm if the driver falls asleep. Tech Stack: OpenCV, Dlib/MediaPipe. ",
+        "code_snippets": []
+    },
+    {
+        "title": "Day 18: QR Code Generator & Decoder",
+        "category": "Challenge",
+        "sub_category": "Phase 1",
+        "day": 18,
+        "description": "Description: A full-stack application to generate custom QR codes and decode uploaded ones. Tech Stack: Flask, Python Libraries. ",
+        "code_snippets": []
+    },
+    {
+        "title": "Day 19: Automatic License Plate Recognition (ALPR)",
+        "category": "Challenge",
+        "sub_category": "Phase 1",
+        "day": 19,
+        "description": "Description: A system to detect vehicles in images and extract the text from their license plates. Tech Stack: OpenCV, EasyOCR. ",
+        "code_snippets": []
+    },
+    {
+        "title": "Day 20: AI Personal Trainer (Pose Estimation)",
+        "category": "Challenge",
+        "sub_category": "Phase 1",
+        "day": 20,
+        "description": "Description: A fitness app that counts repetitions (e.g., bicep curls) and corrects posture using body landmarks. Tech Stack: MediaPipe. ",
+        "code_snippets": []
+    },
+    {
+        "title": "Day 21: AI Background Remover",
+        "category": "Challenge",
+        "sub_category": "Phase 1",
+        "day": 21,
+        "description": "Description: A tool to automatically strip backgrounds from images for e-commerce or design use. Tech Stack: Deep Learning (rembg). ",
+        "code_snippets": []
+    },
+    {
+        "title": "Day 22: Real-Time Emotion Recognition",
+        "category": "Challenge",
+        "sub_category": "Phase 1",
+        "day": 22,
+        "description": "Description: An app that detects and classifies human facial expressions (Happy, Sad, Neutral) via webcam. Tech Stack: DeepFace or Keras. ",
+        "code_snippets": []
+    },
+    {
+        "title": "Day 23: Bulk Image Watermarking Tool",
+        "category": "Challenge",
+        "sub_category": "Phase 1",
+        "day": 23,
+        "description": "Description: A utility for photographers to batch process images, adding logos or text overlays. Tech Stack: Pillow (PIL). 5. Phase 4: NLP, GenAI & Integration (Days 24\u201330) Focus: Large Language Models, APIs, and Complete Products. ",
+        "code_snippets": []
+    },
+    {
+        "title": "Day 24: Automated Resume Parser",
+        "category": "Challenge",
+        "sub_category": "Phase 1",
+        "day": 24,
+        "description": "Description: An NLP tool to extract structured data (Skills, Education, Contact) from unstructured resume files. Tech Stack: NLP (Spacy). ",
+        "code_snippets": []
+    },
+    {
+        "title": "Day 25: Document Similarity & Plagiarism Checker",
+        "category": "Challenge",
+        "sub_category": "Phase 1",
+        "day": 25,
+        "description": "Description: A tool to compare text documents and calculate the percentage of similarity. Tech Stack: NLP (Cosine Similarity). ",
+        "code_snippets": []
+    },
+    {
+        "title": "Day 26: Voice-to-Voice Translator App",
+        "category": "Challenge",
+        "sub_category": "Phase 1",
+        "day": 26,
+        "description": "Description: An application that records speech, translates it to another language, and speaks it back. Tech Stack: Google Translate API, gTTS. ",
+        "code_snippets": []
+    },
+    {
+        "title": "Day 27: \"Code Explainer\" (LLM Wrapper)",
+        "category": "Challenge",
+        "sub_category": "Phase 1",
+        "day": 27,
+        "description": "Description: A developer tool that uses an LLM API to generate English explanations for complex code snippets. Tech Stack: OpenAI/HuggingFace API. ",
+        "code_snippets": []
+    },
+    {
+        "title": "Day 28: Custom URL Shortener",
+        "category": "Challenge",
+        "sub_category": "Phase 1",
+        "day": 28,
+        "description": "Description: A web service that maps long URLs to short, shareable links and tracks click analytics. Tech Stack: Flask, SQLite. ",
+        "code_snippets": []
+    },
+    {
+        "title": "Day 29: CLI Password Manager",
+        "category": "Challenge",
+        "sub_category": "Phase 1",
+        "day": 29,
+        "description": "Description: A secure vault for storing passwords using industrial-strength encryption. Tech Stack: Cryptography (Fernet). ",
+        "code_snippets": []
+    },
+    {
+        "title": "Day 30: The Master Portfolio Website",
+        "category": "Challenge",
+        "sub_category": "Phase 1",
+        "day": 30,
+        "description": "Description: A central portfolio website showcasing all previous 29 projects with links to GitHub and demos. Tech Stack: HTML/CSS or Static Site Generator. 6. LinkedIn Posting Strategy To maximize visibility, every project will be posted using the following structure: The Hook: Clear statement of the problem solved. The Build: Brief explanation of the tech stack used. The Visual: A GIF, screenshot, or architecture diagram. The Link: Direct link to the GitHub Repository. Tags: #30DaysOfCode #Python #MachineLearning #[SpecificLibrary] ",
+        "code_snippets": []
+    },
+    {
+        "title": "Day 31: Neural Network from Scratch",
+        "category": "Challenge",
+        "sub_category": "Phase 2",
+        "day": 31,
+        "description": "Description: Build a simple Feed Forward Neural Network using only NumPy (no ML libraries) to solve a classification problem. This teaches the math behind backpropagation. Tech Stack: Python, NumPy. ",
+        "code_snippets": []
+    },
+    {
+        "title": "Day 32: PyTorch/TensorFlow Image Classifier",
+        "category": "Challenge",
+        "sub_category": "Phase 2",
+        "day": 32,
+        "description": "Description: Rebuild the \"Emotion Recognition\" project using a custom Convolutional Neural Network (CNN) architecture defined layer-by-layer. Tech Stack: PyTorch or TensorFlow. ",
+        "code_snippets": []
+    },
+    {
+        "title": "Day 33: Pneumonia Detection from X-Rays",
+        "category": "Challenge",
+        "sub_category": "Phase 2",
+        "day": 33,
+        "description": "Description: Medical image analysis using Transfer Learning (e.g., ResNet50 or VGG16) to classify chest X-rays. Tech Stack: PyTorch, Torchvision, Kaggle Datasets. ",
+        "code_snippets": []
+    },
+    {
+        "title": "Day 34: StyleGAN Art Generator",
+        "category": "Challenge",
+        "sub_category": "Phase 2",
+        "day": 34,
+        "description": "Description: Implement a Generative Adversarial Network (GAN) to generate new \"fake\" art or faces based on a training dataset. Tech Stack: PyTorch (DCGAN architecture). ",
+        "code_snippets": []
+    },
+    {
+        "title": "Day 35: Time-Series Forecasting (LSTM)",
+        "category": "Challenge",
+        "sub_category": "Phase 2",
+        "day": 35,
+        "description": "Description: Upgrade the \"Stock Market\" concept by using Long Short-Term Memory (LSTM) networks to predict future price ranges based on sequences. Tech Stack: Keras/TensorFlow (Recurrent Neural Networks). ",
+        "code_snippets": []
+    },
+    {
+        "title": "Day 36: Semantic Segmentation (U-Net)",
+        "category": "Challenge",
+        "sub_category": "Phase 2",
+        "day": 36,
+        "description": "Description: Instead of just bounding boxes, build a model that classifies every pixel of an image (e.g., separating roads from sidewalks in self-driving car data). Tech Stack: PyTorch (U-Net). ",
+        "code_snippets": []
+    },
+    {
+        "title": "Day 37: Object Tracking System",
+        "category": "Challenge",
+        "sub_category": "Phase 2",
+        "day": 37,
+        "description": "Description: A system that not only detects objects but assigns them IDs and tracks their movement across video frames. Tech Stack: YOLOv8, DeepSORT. Phase 6: Generative AI & LLM Engineering (Days 38\u201345) Focus: Advanced Large Language Model applications, Vector Databases, and Retrieval-Augmented Generation (RAG). ",
+        "code_snippets": []
+    },
+    {
+        "title": "Day 38: \"Chat with your PDF\" (RAG Pipeline)",
+        "category": "Challenge",
+        "sub_category": "Phase 2",
+        "day": 38,
+        "description": "Description: An upgrade to the Resume Parser. Upload a PDF and ask questions about it using a Vector Database context window. Tech Stack: LangChain, Pinecone/FAISS, OpenAI API/Ollama. ",
+        "code_snippets": []
+    },
+    {
+        "title": "Day 39: Local LLM Runner",
+        "category": "Challenge",
+        "sub_category": "Phase 2",
+        "day": 39,
+        "description": "Description: Set up and run an open-source model (like Llama 3 or Mistral) entirely offline on your local machine with a chat interface. Tech Stack: Ollama, Streamlit. ",
+        "code_snippets": []
+    },
+    {
+        "title": "Day 40: Multi-Modal AI Agent",
+        "category": "Challenge",
+        "sub_category": "Phase 2",
+        "day": 40,
+        "description": "Description: An agent that can accept text and images as input to answer questions (e.g., upload a photo of ingredients, ask for recipes). Tech Stack: GPT-4o API or LLaVA (Open Source). ",
+        "code_snippets": []
+    },
+    {
+        "title": "Day 41: Automated Code Reviewer",
+        "category": "Challenge",
+        "sub_category": "Phase 2",
+        "day": 41,
+        "description": "Description: A GitHub bot that reads pull requests and uses an LLM to comment on potential bugs or optimization improvements. Tech Stack: GitHub API, LangChain. ",
+        "code_snippets": []
+    },
+    {
+        "title": "Day 42: Fine-Tuning a Small Language Model (SLM)",
+        "category": "Challenge",
+        "sub_category": "Phase 2",
+        "day": 42,
+        "description": "Description: Fine-tune a small model (like TinyLlama) on a specific dataset (e.g., medical Q&A or legal text) using QLoRA. Tech Stack: HuggingFace Transformers, PEFT, Google Colab (GPU). ",
+        "code_snippets": []
+    },
+    {
+        "title": "Day 43: Text-to-SQL Generator",
+        "category": "Challenge",
+        "sub_category": "Phase 2",
+        "day": 43,
+        "description": "Description: A tool where users ask questions in English (\"Show me top sales\"), and the AI converts it to a SQL query and runs it against a database. Tech Stack: LangChain, SQLite. ",
+        "code_snippets": []
+    },
+    {
+        "title": "Day 44: AI Voice Assistant 2.0 (Real-time)",
+        "category": "Challenge",
+        "sub_category": "Phase 2",
+        "day": 44,
+        "description": "Description: Upgrade the translator to a conversational assistant with ultra-low latency using WebSocket streaming. Tech Stack: Deepgram (STT), OpenAI (LLM), ElevenLabs (TTS). ",
+        "code_snippets": []
+    },
+    {
+        "title": "Day 45: Prompt Engineering Evaluation Framework",
+        "category": "Challenge",
+        "sub_category": "Phase 2",
+        "day": 45,
+        "description": "Description: A script that tests different prompts against a set of questions to mathematically score which prompt performs best. Tech Stack: Python, RAGAS (Evaluation library). Phase 7: MLOps & Production Engineering (Days 46\u201352) Focus: Taking code from \"it works on my laptop\" to \"it runs in the cloud.\" ",
+        "code_snippets": []
+    },
+    {
+        "title": "Day 46: Model Containerization (Docker)",
+        "category": "Challenge",
+        "sub_category": "Phase 2",
+        "day": 46,
+        "description": "Description: Take your \"House Price Predictor\" and package it into a Docker container so it runs identically on any machine. Tech Stack: Docker, Dockerfile. ",
+        "code_snippets": []
+    },
+    {
+        "title": "Day 47: Production Inference API (FastAPI)",
+        "category": "Challenge",
+        "sub_category": "Phase 2",
+        "day": 47,
+        "description": "Description: Replace simple Flask apps with FastAPI. Implement asynchronous prediction endpoints and Swagger documentation. Tech Stack: FastAPI, Uvicorn, Pydantic. ",
+        "code_snippets": []
+    },
+    {
+        "title": "Day 48: Cloud Deployment (Serverless)",
+        "category": "Challenge",
+        "sub_category": "Phase 2",
+        "day": 48,
+        "description": "Description: Deploy one of your scrapers or APIs to the cloud (AWS Lambda or Google Cloud Functions) to run on a schedule. Tech Stack: AWS/GCP Free Tier. ",
+        "code_snippets": []
+    },
+    {
+        "title": "Day 49: CI/CD Pipeline for ML",
+        "category": "Challenge",
+        "sub_category": "Phase 2",
+        "day": 49,
+        "description": "Description: Set up a GitHub Action that automatically runs tests and checks code quality whenever you push changes to your repo. Tech Stack: GitHub Actions, Pytest, Flake8. ",
+        "code_snippets": []
+    },
+    {
+        "title": "Day 50: Model Monitoring Dashboard",
+        "category": "Challenge",
+        "sub_category": "Phase 2",
+        "day": 50,
+        "description": "Description: A dashboard that tracks the inputs and outputs of your deployed model to detect \"Data Drift\" (when real-world data stops matching training data). Tech Stack: EvidentlyAI or Prometheus. ",
+        "code_snippets": []
+    },
+    {
+        "title": "Day 51: Feature Store Implementation",
+        "category": "Challenge",
+        "sub_category": "Phase 2",
+        "day": 51,
+        "description": "Description: Set up a local feature store to manage and serve features for your ML models consistently. Tech Stack: Feast (Feature Store). ",
+        "code_snippets": []
+    },
+    {
+        "title": "Day 52: Automated ML (AutoML) Pipeline",
+        "category": "Challenge",
+        "sub_category": "Phase 2",
+        "day": 52,
+        "description": "Description: A script that automatically tries 10 different algorithms on a dataset and saves the best one without human intervention. Tech Stack: Optuna or H2O.ai. Phase 8: Capstone Projects (Days 53\u201360) Focus: Complex, full-stack AI applications combining multiple skills. ",
+        "code_snippets": []
+    },
+    {
+        "title": "Day 53-54: Intelligent Video Search Engine",
+        "category": "Challenge",
+        "sub_category": "Phase 2",
+        "day": 53,
+        "description": "Description: Upload a video, and the system indexes it. You can then search \"show me when the car crashes,\" and it jumps to that timestamp. Tech Stack: OpenAI CLIP, Vector DB, FFmpeg. ",
+        "code_snippets": []
+    },
+    {
+        "title": "Day 55-56: \"SaaS\" Content Generator",
+        "category": "Challenge",
+        "sub_category": "Phase 2",
+        "day": 55,
+        "description": "Description: A multi-tenant web app where users log in, pay credits (simulated), and generate blog posts + SEO images. Tech Stack: React/Next.js (Frontend), FastAPI (Backend), Stripe (Test mode). ",
+        "code_snippets": []
+    },
+    {
+        "title": "Day 57-58: Autonomous Web Agent",
+        "category": "Challenge",
+        "sub_category": "Phase 2",
+        "day": 57,
+        "description": "Description: An AI agent that can browse the web to achieve a goal (e.g., \"Find the cheapest flight to London and email me the link\"). Tech Stack: Selenium, LangChain (Agents). ",
+        "code_snippets": []
+    },
+    {
+        "title": "Day 59: Distributed Training Setup",
+        "category": "Challenge",
+        "sub_category": "Phase 2",
+        "day": 59,
+        "description": "Description: Learn how to train a model across multiple GPUs or machines (simulation). Tech Stack: PyTorch Lightning / Ray. ",
+        "code_snippets": []
+    },
+    {
+        "title": "Day 60: The Engineering Portfolio",
+        "category": "Challenge",
+        "sub_category": "Phase 2",
+        "day": 60,
+        "description": "Description: Update your portfolio with a \"System Architecture\" section. For these projects, code is not enough\u2014you need diagrams showing how the Docker, API, and Database interact. ",
+        "code_snippets": []
+    },
+    {
+        "title": "Day 61: Intro to Kubernetes (K8s) for AI",
+        "category": "Challenge",
+        "sub_category": "Phase 3",
+        "day": 61,
+        "description": "Description: Move beyond Docker. Set up a local Kubernetes cluster (using Minikube or Kind) and deploy your \"Sentiment Analyzer\" API as a replicated service that auto-restarts if it crashes. Tech Stack: Kubernetes (kubectl), Minikube, YAML configurations. ",
+        "code_snippets": []
+    },
+    {
+        "title": "Day 62: Workflow Orchestration (Airflow/Prefect)",
+        "category": "Challenge",
+        "sub_category": "Phase 3",
+        "day": 62,
+        "description": "Description: Build a pipeline that runs automatically every night: 1. Scrapes new data, 2. Retrains a model, 3. Emails you the accuracy score. No more running scripts manually. Tech Stack: Apache Airflow or Prefect, Python. ",
+        "code_snippets": []
+    },
+    {
+        "title": "Day 63: High-Performance Serving (Triton)",
+        "category": "Challenge",
+        "sub_category": "Phase 3",
+        "day": 63,
+        "description": "Description: Serve a model using NVIDIA\u2019s Triton Inference Server instead of Flask/FastAPI. Measure the difference in throughput (requests per second). Tech Stack: NVIDIA Triton, Docker. ",
+        "code_snippets": []
+    },
+    {
+        "title": "Day 64: Advanced RAG: Hybrid Search",
+        "category": "Challenge",
+        "sub_category": "Phase 3",
+        "day": 64,
+        "description": "Description: Upgrade your RAG pipelines. Implement \"Hybrid Search\" which combines Keyword Search (BM25) with Vector Search (Embeddings) to improve retrieval accuracy for specific terms. Tech Stack: Pinecone/Weaviate, LangChain, BM25Retriever. ",
+        "code_snippets": []
+    },
+    {
+        "title": "Day 65: Reranking & Evaluation",
+        "category": "Challenge",
+        "sub_category": "Phase 3",
+        "day": 65,
+        "description": "Description: Add a \"Reranker\" step (using a Cross-Encoder model) to your search results to sort them by relevance before sending them to the LLM. Tech Stack: HuggingFace Cross-Encoders, Cohere Rerank API. Phase 10: Optimization & Efficiency (Days 66\u201370) Focus: Making models smaller, faster, and cheaper to run (Quantization and Edge AI). ",
+        "code_snippets": []
+    },
+    {
+        "title": "Day 66: LLM Quantization (GGUF)",
+        "category": "Challenge",
+        "sub_category": "Phase 3",
+        "day": 66,
+        "description": "Description: Take a large open-source model (e.g., Llama-3-8B) and quantize it from 16-bit precision to 4-bit. Run it on a CPU with low RAM. Tech Stack: llama.cpp, GGUF format, Quantization theory. ",
+        "code_snippets": []
+    },
+    {
+        "title": "Description: Run an experiment comparing 3 different quantization methods (from Day 66 ) on a specific task. Publish a blog post showing the trade-off between speed vs. accuracy.",
+        "category": "Challenge",
+        "sub_category": "Phase 4",
+        "day": 66,
+        "description": "Tech Stack: WandB (Weights & Biases), Python. Phase 13: The \"Startup\" MVP Sprint (Days 81\u201389) Focus: Building one massive, complex, production-ready application that combines every skill you've learned: Backend, Frontend, AI, Database, and Auth. Project Theme: \"The AI Copilot Platform\" (Choose a domain: Legal, Medical, or Coding). ",
+        "code_snippets": []
+    },
+    {
+        "title": "Day 67: ONNX Runtime Optimization",
+        "category": "Challenge",
+        "sub_category": "Phase 3",
+        "day": 67,
+        "description": "Description: Convert a standard PyTorch model (like your Image Classifier) to ONNX format and run it using ONNX Runtime to see speed improvements (often 2x-5x faster). Tech Stack: ONNX, ONNX Runtime. ",
+        "code_snippets": []
+    },
+    {
+        "title": "Day 68: Knowledge Distillation",
+        "category": "Challenge",
+        "sub_category": "Phase 3",
+        "day": 68,
+        "description": "Description: Train a tiny \"Student\" model to mimic the predictions of a huge \"Teacher\" model. (e.g., DistilBERT approach). Great for reducing costs. Tech Stack: PyTorch, KD Losses. ",
+        "code_snippets": []
+    },
+    {
+        "title": "Day 69: Edge AI (Mobile Deployment)",
+        "category": "Challenge",
+        "sub_category": "Phase 3",
+        "day": 69,
+        "description": "Description: Convert a model to TensorFlow Lite (TFLite) and run it on a mobile emulator or a Raspberry Pi/IoT device context. Tech Stack: TensorFlow Lite, Android Studio (Emulator) or Python on Edge. ",
+        "code_snippets": []
+    },
+    {
+        "title": "Day 70: Model Profiling & Bottleneck Analysis",
+        "category": "Challenge",
+        "sub_category": "Phase 3",
+        "day": 70,
+        "description": "Description: Use a profiler to find exactly which line of code or which layer in your Neural Network is slowing everything down. Tech Stack: PyTorch Profiler, TensorBoard. Phase 11: The Frontier \u2013 Agents & Multimodal (Days 71\u201375) Focus: The cutting edge of AI\u2014systems that can plan, see, hear, and act autonomously. ",
+        "code_snippets": []
+    },
+    {
+        "title": "Day 71: Multi-Agent Systems (CrewAI)",
+        "category": "Challenge",
+        "sub_category": "Phase 3",
+        "day": 71,
+        "description": "Description: Create a \"Digital Agency\" with three AI agents: a Researcher (finds info), a Writer (drafts content), and a Manager (reviews quality). Watch them collaborate to write a report. Tech Stack: CrewAI or AutoGen. ",
+        "code_snippets": []
+    },
+    {
+        "title": "Description: Build the core logic using the Multi-Agent approach from Day 71. One agent reads, one analyzes, one summarizes.",
+        "category": "Challenge",
+        "sub_category": "Phase 4",
+        "day": 71,
+        "description": "Tech Stack: LangGraph or CrewAI. ",
+        "code_snippets": []
+    },
+    {
+        "title": "Day 72: GraphRAG (Knowledge Graphs)",
+        "category": "Challenge",
+        "sub_category": "Phase 3",
+        "day": 72,
+        "description": "Description: Instead of just vector search, build a system that understands relationships (e.g., \"Elon Musk\" -> \"CEO of\" -> \"Tesla\") using a Knowledge Graph + LLM. Tech Stack: Neo4j, LangChain Graph chains. ",
+        "code_snippets": []
+    },
+    {
+        "title": "Day 73: Audio Intelligence (Whisper + Diarization)",
+        "category": "Challenge",
+        "sub_category": "Phase 3",
+        "day": 73,
+        "description": "Description: Build an app that transcribes a meeting and identifies who is speaking (Speaker Diarization). Tech Stack: OpenAI Whisper, PyAnnotate. ",
+        "code_snippets": []
+    },
+    {
+        "title": "Day 74: Real-Time Video Analytics Pipeline",
+        "category": "Challenge",
+        "sub_category": "Phase 3",
+        "day": 74,
+        "description": "Description: Connect a webcam stream to a Kafka topic, process frames asynchronously (e.g., count people), and display results on a live dashboard. Tech Stack: Apache Kafka, OpenCV, Streamlit. ",
+        "code_snippets": []
+    },
+    {
+        "title": "Day 75: The System Design Challenge",
+        "category": "Challenge",
+        "sub_category": "Phase 3",
+        "day": 75,
+        "description": "Description: No code today. Design the full architecture for \"TikTok's Recommendation System.\" Draw the diagram: Data ingestion -> Training pipeline -> Feature Store -> Inference Service -> Feedback Loop. Tech Stack: Draw.io, System Design principles. ",
+        "code_snippets": []
+    },
+    {
+        "title": "Day 76: The \"ArXiv\" Implementation",
+        "category": "Challenge",
+        "sub_category": "Phase 4",
+        "day": 76,
+        "description": "Description: Find a recent (but simple) research paper on ArXiv (e.g., a new activation function or attention mechanism). Implement it from scratch in PyTorch. Tech Stack: PyTorch, LaTeX (for understanding the math). ",
+        "code_snippets": []
+    },
+    {
+        "title": "Day 77: Hugging Face Model Contributor",
+        "category": "Challenge",
+        "sub_category": "Phase 4",
+        "day": 77,
+        "description": "Description: Take a niche dataset (e.g., \"Indian Legal Text\" or \"Medical Prescriptions\"), fine-tune a model, and publish it to the Hugging Face Hub with a proper Model Card (documentation). Tech Stack: Hugging Face Hub, Transformers. ",
+        "code_snippets": []
+    },
+    {
+        "title": "Day 78: Open Source Contribution",
+        "category": "Challenge",
+        "sub_category": "Phase 4",
+        "day": 78,
+        "description": "Description: Find a popular repo (LangChain, Pandas, Scikit-learn) with a \"Good First Issue\" tag. Fix a bug or improve documentation and submit a Pull Request (PR). Tech Stack: GitHub, Git. ",
+        "code_snippets": []
+    },
+    {
+        "title": "Day 79: Custom Loss Function Design",
+        "category": "Challenge",
+        "sub_category": "Phase 4",
+        "day": 79,
+        "description": "Description: Write a custom loss function that penalizes specific types of errors more than others (e.g., for a medical diagnosis model where False Negatives are dangerous). Tech Stack: PyTorch/TensorFlow Math. ",
+        "code_snippets": []
+    },
+    {
+        "title": "Day 80: Model Benchmarking Study",
+        "category": "Challenge",
+        "sub_category": "Phase 4",
+        "day": 80,
+        "description": "",
+        "code_snippets": []
+    },
+    {
+        "title": "Day 81: Product Spec & Architecture",
+        "category": "Challenge",
+        "sub_category": "Phase 4",
+        "day": 81,
+        "description": "Description: Define the features. (e.g., \"Users upload contracts, AI flags risks, and suggests edits\"). Draw the database schema. Tool: Notion/Obsidian. ",
+        "code_snippets": []
+    },
+    {
+        "title": "Day 82: The Data Pipeline",
+        "category": "Challenge",
+        "sub_category": "Phase 4",
+        "day": 82,
+        "description": "Description: specific ingestion pipeline that handles PDF/Text parsing and chunks data into a Vector Database (Weaviate/Pinecone). Tech Stack: Unstructured.io, LangChain. ",
+        "code_snippets": []
+    },
+    {
+        "title": "Day 83: The Reasoning Engine (Agentic)",
+        "category": "Challenge",
+        "sub_category": "Phase 4",
+        "day": 83,
+        "description": "",
+        "code_snippets": []
+    },
+    {
+        "title": "Day 84: Backend API & Auth",
+        "category": "Challenge",
+        "sub_category": "Phase 4",
+        "day": 84,
+        "description": "Description: Wrap the engine in a FastAPI service. Add User Authentication (OAuth or JWT) so users have private accounts. Tech Stack: FastAPI, Supabase/Firebase Auth. ",
+        "code_snippets": []
+    },
+    {
+        "title": "Day 85: The \"Streaming\" Frontend",
+        "category": "Challenge",
+        "sub_category": "Phase 4",
+        "day": 85,
+        "description": "Description: Build a polished UI. Crucial feature: The AI response must stream token-by-token (like ChatGPT), not wait to load. Tech Stack: React (Next.js) or Streamlit. ",
+        "code_snippets": []
+    },
+    {
+        "title": "Day 86: Payment Gateway Integration",
+        "category": "Challenge",
+        "sub_category": "Phase 4",
+        "day": 86,
+        "description": "Description: Implement a \"Freemium\" model. Users get 3 free credits, then must \"pay\" (Simulated/Test Mode) to continue. Tech Stack: Stripe API (Test Mode). ",
+        "code_snippets": []
+    },
+    {
+        "title": "Day 87: Deployment & Domain",
+        "category": "Challenge",
+        "sub_category": "Phase 4",
+        "day": 87,
+        "description": "Description: Deploy the frontend (Vercel), backend (Render/AWS), and database. Connect a custom domain if possible. Tech Stack: Vercel, AWS/GCP. ",
+        "code_snippets": []
+    },
+    {
+        "title": "Day 88: Red Teaming (Security)",
+        "category": "Challenge",
+        "sub_category": "Phase 4",
+        "day": 88,
+        "description": "Description: Try to break your own AI. rapid-fire Prompt Injection attacks to see if you can make it say something toxic. Patch the holes. Tech Stack: Python scripts, Prompt Engineering. ",
+        "code_snippets": []
+    },
+    {
+        "title": "Day 89: The Demo Video",
+        "category": "Challenge",
+        "sub_category": "Phase 4",
+        "day": 89,
+        "description": "Description: Record a high-quality 60-second Loom/Obs video walking through the problem and your solution. Tool: Loom/OBS. ",
+        "code_snippets": []
+    },
+    {
+        "title": "Phase 14: The Finish Line (Day 90)",
+        "category": "Challenge",
+        "sub_category": "Phase 4",
+        "day": 90,
+        "description": "Focus: Visibility and Career Capital. ",
+        "code_snippets": []
+    },
+    {
+        "title": "Day 90: The Grand Launch",
+        "category": "Challenge",
+        "sub_category": "Phase 4",
+        "day": 90,
+        "description": "Description: Launch your MVP on Product Hunt or Reddit. Write a comprehensive \"Mega-Thread\" on LinkedIn summarizing the entire 90-day journey, linking to your best 5 repos. Action: Update Resume/CV with \"AI Engineer\" title and these projects. ",
+        "code_snippets": []
+    }
+]
